@@ -1,6 +1,5 @@
 extension Strain {
-    /// Poisson's ratio: how much a material narrows as it stretches, stored in one (a pure number).
-    public enum Ratio {}
+    @frozen public enum Ratio {}
 }
 
 extension Strain.Ratio: Quantity.Kind {
@@ -8,6 +7,5 @@ extension Strain.Ratio: Quantity.Kind {
 }
 
 extension Strain.Ratio {
-    /// An amount of Poisson's ratio, its scalar in one (a pure number).
     public typealias Value<Scalar> = Tagged<Strain.Ratio, Scalar>
 }
