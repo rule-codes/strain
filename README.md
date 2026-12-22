@@ -4,6 +4,13 @@ Use this package when a value is strain: how much a material stretches, relative
 
 Class: atom.
 
+Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence), from €1,000 a year.
+
+## Install
+
+- `.package(url: "https://github.com/rule-codes/strain", branch: "main")`
+- `.product(name: "Strain", package: "strain")`
+
 ## Products
 
 - `Strain` (library)
