@@ -1,4 +1,4 @@
-@frozen public enum Strain {}
+public enum Strain {}
 
 extension Strain: Quantity.Kind {
     public static var dimension: Quantity.Dimension { Quantity.Dimension() }

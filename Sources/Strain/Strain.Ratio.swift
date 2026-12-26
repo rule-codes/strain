@@ -1,5 +1,5 @@
 extension Strain {
-    @frozen public enum Ratio {}
+    public enum Ratio {}
 }
 
 extension Strain.Ratio: Quantity.Kind {
